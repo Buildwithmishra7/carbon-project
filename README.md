@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./src/assets/carbonlens-banner.png" alt="CarbonLens — personal carbon coach" width="100%" />
+<img src="./src/assets/carbonlens-banner.png" alt="Carbon footprint project — personal carbon coach" width="100%" />
 
 # carbon footprint project 
 ### See your carbon footprint. Shrink it on autopilot.
