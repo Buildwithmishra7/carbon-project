@@ -2,8 +2,7 @@
 
 <img src="./src/assets/carbonlens-banner.png" alt="CarbonLens — personal carbon coach" width="100%" />
 
-# CarbonLens
-
+# carbon footprint project 
 ### See your carbon footprint. Shrink it on autopilot.
 
 _A personal carbon-footprint awareness & coaching platform — measure, understand,
